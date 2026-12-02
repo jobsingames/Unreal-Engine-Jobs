@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Unreal Engine Jobs — 2026
 
-<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
+<sub><small>Last updated: Dec 2, 2026 at 10:46 UTC</small></sub>
 
 Daily Unreal Engine jobs curated by Jobs in Games.
 Updated daily by [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs).
@@ -12,6 +12,7 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Riot Games](https://jobsingames.com/jobs/riot-games-technical-artist-tools-and-pipeline-unpublished-r-and-d-product-eeb5c7a1?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://jobsingames.com/jobs/riot-games-technical-artist-tools-and-pipeline-unpublished-r-and-d-product-eeb5c7a1?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Sydney, Australia | On Site | Full Time | Dec 2 |
 | **[2K](https://jobsingames.com/jobs/2k-senior-lighting-artist-1e70a99a?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Lighting Artist](https://jobsingames.com/jobs/2k-senior-lighting-artist-1e70a99a?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Brighton, England, United Kingdom; Brno, South Moravian, Czechia; Prague, Czech Republic | On Site | Full Time | Nov 26 |
 | **[Epic Games](https://jobsingames.com/jobs/epic-games-senior-engine-programmer-verse-framework-c10f8c22?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Engine Programmer, Verse Framework](https://jobsingames.com/jobs/epic-games-senior-engine-programmer-verse-framework-c10f8c22?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | London,England,United Kingdom | On Site | Full Time | Nov 24 |
 | **[Epic Games](https://jobsingames.com/jobs/epic-games-senior-engine-programmer-verse-framework-2480d96a?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Engine Programmer, Verse Framework](https://jobsingames.com/jobs/epic-games-senior-engine-programmer-verse-framework-2480d96a?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | BLANK,BLANK,Multiple Locations | On Site | Full Time | Nov 24 |
@@ -39,7 +40,6 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 | **[Riot Games](https://jobsingames.com/jobs/riot-games-qa-engineer-ii-valorant-organized-play-4e894fbb?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[QA Engineer II - VALORANT, Organized Play](https://jobsingames.com/jobs/riot-games-qa-engineer-ii-valorant-organized-play-4e894fbb?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Los Angeles, USA | On Site | Full Time | Nov 4 |
 | **[Epic Games](https://jobsingames.com/jobs/epic-games-senior-cyber-defense-operations-analyst-bd83b511?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Cyber Defense Operations Analyst](https://jobsingames.com/jobs/epic-games-senior-cyber-defense-operations-analyst-bd83b511?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Montreal,Quebec,Canada | On Site | Full Time | Nov 3 |
 | **[Epic Games](https://jobsingames.com/jobs/epic-games-environment-art-outsource-lead-410f6e57?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Environment Art Outsource Lead](https://jobsingames.com/jobs/epic-games-environment-art-outsource-lead-410f6e57?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | BLANK,BLANK,Multiple Locations | On Site | Full Time | Nov 3 |
-| **[2K](https://jobsingames.com/jobs/2k-senior-writer-d5b0840d?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Writer](https://jobsingames.com/jobs/2k-senior-writer-d5b0840d?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Novato, California, United States | On Site | Full Time | Oct 30 |
 | **[2K](https://jobsingames.com/jobs/2k-senior-writer-d24ed655?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Writer](https://jobsingames.com/jobs/2k-senior-writer-d24ed655?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Montréal, Quebec, Canada | On Site | Full Time | Oct 30 |
 | **[2K](https://jobsingames.com/jobs/2k-senior-technical-animator-d496e2c0?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Technical Animator](https://jobsingames.com/jobs/2k-senior-technical-animator-d496e2c0?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Novato, California, United States | On Site | Full Time | Oct 29 |
 | **[2K](https://jobsingames.com/jobs/2k-senior-technical-animator-647b7db5?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | **[Senior Technical Animator](https://jobsingames.com/jobs/2k-senior-technical-animator-647b7db5?utm_source=github&utm_medium=repo&utm_campaign=github-unreal-jobs)** | Montréal, Quebec, Canada | On Site | Full Time | Oct 29 |
@@ -52,7 +52,7 @@ _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-12-01 archive](archive/2026-12-01.md)
+- [2026-12-02 archive](archive/2026-12-02.md)
 
 ## About This Repository
 
